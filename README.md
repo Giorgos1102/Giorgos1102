@@ -1,4 +1,4 @@
-## Hi there, I'm Georgios (George) Basiadakis 👋
+## Hi there, I'm Giorgos (George) Basiadakis 👋
 Final-year Electrical & Computer Engineering student at the Hellenic Mediterranean University.
 
 #### Core Focus
